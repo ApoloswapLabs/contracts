@@ -1,0 +1,67 @@
+{
+  "chainId": 1301,
+  "contracts": {
+    "TickPrice": {
+      "address": "0xDd2b08533dB75ED63AEe52D9b3e2c8DaA1C63b61",
+      "startBlock": 67049821,
+      "txHash": "0x00232f55d05b2799bcdc87b203ef1b1ae0183ea61beea062fd23422095a17ba7"
+    },
+    "DynamicFeeOrdering": {
+      "address": "0x4c5901d2d168106C2fC274eF9445e085e9164Ae3",
+      "startBlock": 67049830,
+      "txHash": "0xa95c30a57ada8cd4a15e3d3ee3603c45b4e4603cf42c1a3e9f1d158a8e9f867c"
+    },
+    "AsyncMatching": {
+      "address": "0x25d47EC632B406D307e5d3803b13015452156521",
+      "startBlock": 67049873,
+      "txHash": "0xaa3629987ceefe4cdcf45dd4277c51c7303be64fd541c8d80c112ba66e45132e"
+    },
+    "PoolManager": {
+      "address": "0x00B036B58a818B1BC34d502D3fE730Db729e62AC",
+      "startBlock": 7092034,
+      "txHash": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "ApoloSwap": {
+      "address": "0x914B6D0B00f0897a1FdaE43329556F477cf86888",
+      "startBlock": 67049925,
+      "txHash": "0xe4c95eaadd2f93f1a2738be85b5f06638e1c6d5259a8a23d011068a96dc31cf4"
+    },
+    "Router": {
+      "address": "0xd31b1B308090e461c9944510fECdA447f849Ca52",
+      "startBlock": 67049925,
+      "txHash": "0xcc351c1ccac61d441e4d4178e94e16d16912695d12d15729ac889d1d85086c66"
+    },
+    "FeeVault": {
+      "address": "0x8FD7A76C8E440B3807216fe59fC7d653607Cb19a",
+      "startBlock": 67049925,
+      "txHash": "0xe4c95eaadd2f93f1a2738be85b5f06638e1c6d5259a8a23d011068a96dc31cf4"
+    },
+    "WithdrawalRouter": {
+      "address": "0x023b3dc1d065887e492efd2e4474d91dd4be0341",
+      "startBlock": 66582590,
+      "txHash": "0x2c249e8361b6abcc9b7bea71bf4447601d8868dd79854cbdd45c6f914c084148"
+    },
+    "TickBitmap": {
+      "address": "0x977Aee08690CB39A5dab41937eCdbD70e1Bf4a21",
+      "startBlock": 67049839,
+      "txHash": "0x35fb3199c141e01e45d015ea41da3a22c3f6fac10379e0a5795d49aafd4d07b6"
+    },
+    "EligiblePrice": {
+      "address": "0x5C51B17E1b1D842C168aeDcF001014Fe55b60f8e",
+      "startBlock": 67049851,
+      "txHash": "0x5819bb9fc607974249e310f0412f9ace21b61c3d2283f53cd872cb7b8252f264"
+    },
+    "PriorityFeeUpdates": {
+      "address": "0xB4852dD48089D4ec47e8f622111FE305F70dDB6C",
+      "startBlock": 67049862,
+      "txHash": "0xd8cc46a4b69e3ca5bcc814377966ae32789b7505af890c8ed7d5946f848e88ac"
+    }
+  },
+  "updatedAt": 1793902352,
+  "release": "v1.3.0",
+  "sourceCommit": "c9372ff9577ba3950fa321090a7bfb559fc964a4",
+  "features": {
+    "priorityFeeTopUps": true,
+    "tickBitmap": true
+  }
+}

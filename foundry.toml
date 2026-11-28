@@ -1,0 +1,50 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["dependencies"]
+ffi = true
+fs_permissions = [
+  # Formal immutable checks read compiler-declared byte ranges from artifacts.
+  { access = "read", path = "./out/" },
+  { access = "read", path = "./out-solar/" },
+  { access = "read", path = "./out-solar-coverage/" },
+  { access = "read", path = "./broadcast/" },
+  { access = "read-write", path = "./deployments/" },
+]
+solc_version = "0.8.26"
+# Favor lower execution gas; runtime sizes remain below EIP-170 with linked TickPrice.
+optimizer = true
+optimizer_runs = 10_000
+# Tests named `*_finding_*` are counterexamples the bytecode gives to a Formal Mind theorem (see
+# test/formal/README.md, "Findings"). They fail by design until the model is fixed, so the default run
+# skips them; `FOUNDRY_PROFILE=findings forge test` runs exactly those.
+no_match_test = "_finding_"
+
+# The invariant campaign the audit scope (audit/AUDIT_SCOPE_11_03_26.md) records.
+# Foundry's own default, 256 runs x depth 500, takes about half an hour here: the invariants scan
+# every order placed so far after each call. For a longer campaign: FOUNDRY_PROFILE=deep forge test.
+[profile.default.invariant]
+runs = 64
+depth = 64
+fail_on_revert = true
+
+[profile.deep.invariant]
+runs = 256
+depth = 500
+fail_on_revert = true
+
+[profile.findings]
+match_test = "_finding_"
+no_match_test = "^$"
+
+[dependencies]
+forge-std = "1.16.0"
+uniswap-v4-core = "4"
+solmate = "6.8.0"
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
+
+[rpc_endpoints]
+unichain = "https://mainnet.unichain.org"
+elysium = "https://rpc.elysium.kinetiq.xyz"
+elysium_testnet = "https://testnet-rpc.elysium.kinetiq.xyz"

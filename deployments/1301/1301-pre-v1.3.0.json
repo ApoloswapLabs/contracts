@@ -1,0 +1,46 @@
+{
+  "chainId": 1301,
+  "contracts": {
+    "TickPrice": {
+      "address": "0x4FFE1e1C663A8f4D09ddBD52902fcd1ba9F4ff5F",
+      "startBlock": 66719759,
+      "txHash": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "DynamicFeeOrdering": {
+      "address": "0xCfEe50D16C2Aea951Bc2302De14d875Cb51a938c",
+      "startBlock": 66719772,
+      "txHash": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "AsyncMatching": {
+      "address": "0xac90214FF07101Ec1cB4D52503A3bbb0c7F544b7",
+      "startBlock": 66719783,
+      "txHash": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "PoolManager": {
+      "address": "0x00B036B58a818B1BC34d502D3fE730Db729e62AC",
+      "startBlock": 7092034,
+      "txHash": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "ApoloSwap": {
+      "address": "0x91B1e6C36Af74737FF82A654Fa7a1747fE186888",
+      "startBlock": 66737245,
+      "txHash": "0x524c0dafb4952f696967e1c33c7c2e3be566f6957f0342b9751e980252c84fb3"
+    },
+    "Router": {
+      "address": "0x9FecF58D791d7167826EA18e2f653A8CDED79C1c",
+      "startBlock": 66737245,
+      "txHash": "0xe85185b6530a4b848194126591aeb3e625ace3e8de138304a203ea44079526e5"
+    },
+    "FeeVault": {
+      "address": "0xbB4FEEBf05D6F4f6eE76f951ce6964e48E5ce9A4",
+      "startBlock": 66737245,
+      "txHash": "0x524c0dafb4952f696967e1c33c7c2e3be566f6957f0342b9751e980252c84fb3"
+    },
+    "WithdrawalRouter": {
+      "address": "0x023b3dc1d065887e492efd2e4474d91dd4be0341",
+      "startBlock": 66582590,
+      "txHash": "0x2c249e8361b6abcc9b7bea71bf4447601d8868dd79854cbdd45c6f914c084148"
+    }
+  },
+  "updatedAt": 1793589673
+}
